@@ -1,0 +1,70 @@
+:root{
+    --default_text_color: #000;
+    --accent_text_color: #A4C1E5;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+}
+
+header{
+    padding: 25px;
+    border-bottom: 2px solid #dedede;
+}
+
+.logo{
+    text-align: center;
+}
+
+.menu{
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.menu a{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--default_text_color);
+    transition: all 0.3s linear;
+    padding: 8px 15px;
+
+    border-bottom: 3px solid transparent;
+}
+
+.menu a:hover{
+    background-color: var(--accent_text_color);
+    color: #fff;
+    border-color: red;
+}
+
+#hero{
+    height: 350px;
+    padding: 0 25px;
+    background: url('../img/header.jpg') no-repeat center;
+    background-size: cover;
+
+}
+
+.hero_container{
+    max-width: 640px;
+    text-align: center;
+}
+.hero_links{
+    gap:25px;
+}
+.hero_link{
+    text-decoration: none;
+    background: var(--accent_text_color);
+    color: #fff;
+    display: block;
+    padding: 8px 15px;
+}
+
+.d_flex_center_wrap{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
